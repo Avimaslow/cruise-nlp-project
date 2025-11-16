@@ -14,23 +14,25 @@ The pipeline is split into two parts:
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
-\`\`\`
+
+This repository is organized into three main components: data collection, analysis notebook, and the resulting data file.
+
+```bash
 cruise-nlp-project/
 ├── scraping/
-│   ├── main.py                     # Reddit scraping logic (PRAW)
-│   └── enrich_reddit_reviews.py    # Optional enrichment / preprocessing
+│   ├── main.py                     # Reddit scraping logic (PRAW)
+│   └── enrich_reddit_reviews.py    # Optional data enrichment / preprocessing scripts
 ├── data/
-│   └── cruise_reddit_posts_enriched.csv   # Enriched dataset with ships, destinations, sentiment, etc.
+│   └── cruise_reddit_posts_enriched.csv # The final enriched dataset used for analysis
 ├── notebook/
-│   └── NLPCruiseAnalysis.ipynb     # Main analysis notebook (Google Colab-compatible)
+│   └── NLPCruiseAnalysis.ipynb     # Main analysis notebook (Google Colab-compatible)
 └── README.md
-\`\`\`
-
+```
 ---
 
-## 🛰 Data Collection (local / PyCharm)
+##  Data Collection (local / PyCharm)
 
 The scraper uses PRAW to pull posts from cruise subreddits like:
 
@@ -66,7 +68,7 @@ Final result: **\`cruise_reddit_posts_enriched.csv\`**.
 
 ---
 
-## 📊 Analysis (Google Colab Notebook)
+##  Analysis (Google Colab Notebook)
 
 The main notebook lives at:
 
@@ -105,7 +107,7 @@ It covers:
 
 ---
 
-## ▶️ How to Run the Notebook in Colab
+##  How to Run the Notebook in Colab
 
 Once this repository is on GitHub, you can open the notebook directly in Google Colab using a URL of the form:
 
@@ -127,7 +129,7 @@ Replace \`YOUR_GITHUB_USERNAME\` with your actual GitHub handle.
 
 ---
 
-## 🛠 Dependencies (scraping & enrichment)
+##  Dependencies (scraping & enrichment)
 
 For the scraping/enrichment scripts, you’ll typically need:
 
@@ -138,13 +140,13 @@ For the scraping/enrichment scripts, you’ll typically need:
 
 Example install:
 
-\`\`\bash
+```bash
 pip install praw pandas vaderSentiment
-\`\`\
+```
 
 ---
 
-## 🌍 Why This Project Matters
+##  Why This Project Matters
 
 From a **product / data** perspective, this project demonstrates:
 
